@@ -37,6 +37,19 @@
     <div 
         style="width:100px;height:100px;border:1px solid black"
         onclick="alert('Click detected')">Не тикай у мене</div>
-
+    <div 
+        style="width:100px;height:100px;border:1px solid black"
+        id="block2">Не наводься на мене</div>
+    <div 
+        style="width:100px;height:100px;border:1px solid black"
+        id="block3">Не наводься на мене</div>    
+    <script>
+        block2.onmouseenter = function() {
+            alert("On Mouse Enter detected");
+        }
+        block3.addEventListener('mouseover',function() {
+            block3.style['background-color'] = "#pink";
+        });
+    </script>    
 </body>
 </html>
